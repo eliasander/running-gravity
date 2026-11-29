@@ -1,0 +1,56 @@
+body {
+	height: 100vh;
+}
+main {
+	gap: 24px;
+	margin: auto;
+	justify-content: center;
+	align-content: center;
+}
+h1 {
+	font-size: 4rem;
+	text-align: center;
+}
+.subheader {
+	text-align: center;
+	margin: 15px;
+}
+
+.contact-page {
+	display: flex;
+	flex-direction: column;
+}
+
+@media screen and (min-width: 800px) {
+	.contact-page {
+		display: flex;
+		flex-direction: row;
+	}
+}
+
+.quick-info {
+	flex: 5;
+}
+
+.form {
+	flex: 5;
+}
+.form #fname,
+.form #lname,
+.form #email,
+.form #phone,
+.form #message {
+	font-size: 18px;
+	width: 100%;
+}
+
+textarea {
+	font-family: system-ui, sans-serif;
+	line-height: 1.6;
+}
+
+.name-container {
+	display: flex;
+	gap: 20px;
+	width: 100%;
+}
