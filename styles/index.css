@@ -52,7 +52,7 @@ h2 {
 	border-bottom: 2px solid var(--olive-5);
 }
 
-@media screen and (min-width: 1400px) {
+@media screen and (min-width: 1000px) {
 	main {
 		flex-direction: row;
 	}
