@@ -197,6 +197,7 @@ footer .links a {
 .btn {
 	display: flex;
 	align-items: center;
+	border: none;
 	padding: 12px 24px;
 	background-color: var(--olive-6);
 	color: var(--olive-12);

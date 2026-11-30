@@ -94,6 +94,19 @@
 								eu lacus sodales, eu pellentesque lorem tempus.
 								Praesent non convallis nibh.
 							</p>
+							<div class="buy-options">
+								<button
+									class="btn btn-primary"
+									type="button"
+									id="buyBtn"
+								>
+									Express checkout
+								</button>
+								<span>Or</span>
+								<a class="btn" href="/contact.html"
+									>Contact us</a
+								>
+							</div>
 						</div>
 						<div class="specifications">
 							<h2>Specifications</h2>
@@ -249,5 +262,65 @@
 				/>
 			</div>
 		</footer>
+
+		<script>
+		const googlePaymentDataRequest = {
+			environment: "TEST",
+			apiVersion: 2,
+			apiVersionMinor: 0,
+			merchantInfo: {
+				// A merchant ID is available after approval by Google.
+				// @see {@link https://developers.google.com/pay/api/web/guides/test-and-deploy/integration-checklist}
+				// merchantId: '12345678901234567890',
+				merchantName: "RUNNING GRAVITY",
+			},
+			allowedPaymentMethods: [
+				{
+					type: "CARD",
+					parameters: {
+						allowedAuthMethods: ["PAN_ONLY", "CRYPTOGRAM_3DS"],
+						allowedCardNetworks: [
+							"AMEX",
+							"DISCOVER",
+							"INTERAC",
+							"JCB",
+							"MASTERCARD",
+							"VISA",
+						],
+					},
+					tokenizationSpecification: {
+						type: "PAYMENT_GATEWAY",
+						// Check with your payment gateway on the parameters to pass.
+						// @see {@link https://developers.google.com/pay/api/web/reference/request-objects#gateway}
+						parameters: {
+							gateway: "example",
+							gatewayMerchantId: "exampleGatewayMerchantId",
+						},
+					},
+				},
+			],
+		};
+
+		document.querySelector("#buyBtn").addEventListener("click", () => {
+			const request = new PaymentRequest(
+				[
+					{
+						supportedMethods: "https://google.com/pay",
+						data: googlePaymentDataRequest,
+					},
+				],
+				{
+					total: {
+						label: "Total",
+						amount: {
+							currency: "SEK",
+							value: "100000000",
+						},
+					},
+				},
+			);
+			request.show().then((res) => res.complete("success"));
+		});
+		</script>
 	</body>
 </html>
