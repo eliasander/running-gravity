@@ -2,7 +2,6 @@ body {
 	height: 100vh;
 }
 main {
-	gap: 24px;
 	margin: auto;
 	justify-content: center;
 	align-content: center;
@@ -29,19 +28,23 @@ h1 {
 }
 
 .quick-info {
-	flex: 5;
+	flex: 1;
 }
 
 .form {
-	flex: 5;
+	flex: 1;
 }
+.form #gname,
 .form #fname,
-.form #lname,
 .form #email,
 .form #phone,
 .form #message {
 	font-size: 18px;
 	width: 100%;
+
+	padding: 0;
+	border: 0;
+	outline: 1px solid var(--text-color);
 }
 
 textarea {
@@ -50,7 +53,8 @@ textarea {
 }
 
 .name-container {
-	display: flex;
-	gap: 20px;
+		display: flex;
+		justify-content: space-between;
+	gap: 12px;
 	width: 100%;
 }
