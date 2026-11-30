@@ -53,8 +53,8 @@ textarea {
 }
 
 .name-container {
-		display: flex;
-		justify-content: space-between;
+	display: flex;
+	justify-content: space-between;
 	gap: 12px;
 	width: 100%;
 }
