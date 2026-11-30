@@ -110,16 +110,18 @@
 				</div>
 				<div class="form">
 					<form>
-						<label for="name">Name</label>
+						<label for="fname">Name</label>
 						<div class="name-container">
 							<input
 								type="text"
+								autocomplete="given-name"
 								id="fname"
 								name="fname"
 								value=""
 							/>
 							<input
 								type="text"
+								autocomplete="family-name"
 								id="lname"
 								name="lname"
 								value=""
@@ -127,10 +129,22 @@
 						</div>
 
 						<label for="email">Email</label>
-						<input type="text" id="email" name="email" value="" />
+						<input
+							type="text"
+							autocomplete="email"
+							id="email"
+							name="email"
+							value=""
+						/>
 
 						<label for="phone">Phone (optional)</label>
-						<input type="text" id="phone" name="phone" value="" />
+						<input
+							type="text"
+							autocomplete="tel"
+							id="phone"
+							name="phone"
+							value=""
+						/>
 
 						<label for="message">Message</label>
 						<textarea id="message" name="message"></textarea>
