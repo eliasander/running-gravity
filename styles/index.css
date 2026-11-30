@@ -52,10 +52,6 @@ h2 {
 	border-bottom: 2px solid var(--olive-5);
 }
 
-.information div {
-	columns: 3;
-}
-
 @media screen and (min-width: 1400px) {
 	main {
 		flex-direction: row;
@@ -65,5 +61,8 @@ h2 {
 	}
 	.card {
 		width: 17vw;
+	}
+	.information div {
+		columns: 3;
 	}
 }
