@@ -165,9 +165,6 @@ footer {
 	font-family: var(--nav-font-family);
 }
 
-footer .badges {
-}
-
 footer .slogan {
 	color: var(--text-color-contrast);
 	font-family: var(--title-font-family);
